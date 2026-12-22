@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WolvesAndSheep.Cli/WolvesAndSheep.Cli.csproj" />
+  <Project Path="WolvesAndSheep.Core/WolvesAndSheep.Core.csproj" />
+  <Project Path="WolvesAndSheep.Wpf/WolvesAndSheep.Wpf.csproj" />
+</Solution>

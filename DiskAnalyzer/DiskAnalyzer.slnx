@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DiskAnalyzer.Cli/DiskAnalyzer.Cli.csproj" />
+  <Project Path="DiskAnalyzer.Core/DiskAnalyzer.Core.csproj" />
+  <Project Path="DiskAnalyzer.Wpf/DiskAnalyzer.Wpf.csproj" />
+</Solution>

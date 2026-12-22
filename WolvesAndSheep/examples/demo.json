@@ -1,0 +1,30 @@
+{
+  "StartPosition": {
+    "Row": 7,
+    "Column": 0
+  },
+  "Moves": [
+    {
+      "From": {
+        "Row": 7,
+        "Column": 0
+      },
+      "To": {
+        "Row": 6,
+        "Column": 1
+      },
+      "Player": "Sheep"
+    },
+    {
+      "From": {
+        "Row": 0,
+        "Column": 1
+      },
+      "To": {
+        "Row": 1,
+        "Column": 0
+      },
+      "Player": "Wolves"
+    }
+  ]
+}

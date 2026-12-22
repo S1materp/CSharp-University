@@ -1,0 +1,4 @@
+bin/
+obj/
+.vs/
+.ipynb_checkpoints/
